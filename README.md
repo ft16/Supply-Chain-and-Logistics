@@ -2,7 +2,7 @@
 
 Power BI supply chain dashboard by Fady Tarek.
 
-![Dashboard preview](https://ft16.github.io/fadyportfolio/assets/supply-chain-logistics.png)
+![Dashboard preview](images/dashboard.png)
 
 ## Key findings
 
